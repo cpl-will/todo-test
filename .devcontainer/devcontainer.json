@@ -1,0 +1,5 @@
+{
+    "name": "NodeJS minimal",
+    "image": "mcr.microsoft.com/devcontainers/javascript-node:26",
+    "postCreateCommand": "npm install"
+}
