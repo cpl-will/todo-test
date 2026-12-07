@@ -1,5 +1,5 @@
 {
-    "name": "NodeJS minimal",
-    "image": "mcr.microsoft.com/devcontainers/javascript-node:26",
-    "postCreateCommand": "npm install"
+    "name": ".NET 10 minimal",
+    "image": "mcr.microsoft.com/devcontainers/dotnet:10.0",
+    "postCreateCommand": "dotnet restore"
 }
